@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this archived software version when using these materials."
+title: "Silent adapters and seed-dependent training collapse in SenseFi: replication materials"
+type: software
+authors:
+  - name: "SenseFi seed-collapse replication contributors"
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/a5151883/sensefi-seed-collapse"
